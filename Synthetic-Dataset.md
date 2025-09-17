@@ -20,7 +20,7 @@ To train and evaluate the models, we created a **comprehensive synthetic dataset
 
 | With Helmet | Without Helmet |
 |-------------|----------------|
-| ![Ajay Shetty – Helmet](ajayshetty.png) | ![Gayatri Ramaswamy – No Helmet](gayatriramaswamy.png) |
+| ![Ajay Shetty – Helmet](images/ajayshetty.png) | ![Gayatri Ramaswamy – No Helmet](images/gayatriramaswamy.png) |
 
 > These images must be located in the **root** of your repository so the links work correctly.
 
