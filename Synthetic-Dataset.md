@@ -6,11 +6,11 @@ To train and evaluate the models, we created a **comprehensive synthetic dataset
 
 ## Dataset Specifications
 
-| Aspect            | Details                                                                                       |
-|-------------------|-----------------------------------------------------------------------------------------------|
-| **Model Used**    | Stable Diffusion – Realistic Vision V5.1                                                      |
-| **Total Images**  | 450 (225 with helmet, 225 without)                                                            |
-| **Metadata**      | Each image includes unique metadata: Indian names, gender, age, appearance traits (beard, glasses, skin tone) |
+| Aspect              | Details                                                                                       |
+|---------------------|-----------------------------------------------------------------------------------------------|
+| **Model Used**      | Stable Diffusion – Realistic Vision V5.1                                                      |
+| **Total Images**    | 450 (225 with helmet, 225 without)                                                            |
+| **Metadata**        | Each image includes unique metadata: Indian names, gender, age, appearance traits (beard, glasses, skin tone) |
 | **Scene Diversity** | 50+ construction & industrial scenes (construction sites, warehouses, roadwork, factories) with multiple helmet colors |
 | **Directory Structure** | `helmet/` and `no_helmet/` folders for clear separation |
 
@@ -20,9 +20,9 @@ To train and evaluate the models, we created a **comprehensive synthetic dataset
 
 | With Helmet | Without Helmet |
 |-------------|----------------|
-| ![Helmet Example](images/helmet_sample.jpg) | ![No Helmet Example](images/no_helmet_sample.jpg) |
+| ![Ajay Shetty – Helmet](ajayshetty.png) | ![Gayatri Ramaswamy – No Helmet](gayatriramaswamy.png) |
 
-> *Make sure the image files are uploaded to your repo or wiki under the correct paths.*
+> Make sure the `images/` folder exists in your repo/wiki and contains these two files.
 
 ---
 
