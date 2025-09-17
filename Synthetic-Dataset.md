@@ -22,7 +22,7 @@ To train and evaluate the models, we created a **comprehensive synthetic dataset
 |-------------|----------------|
 | ![Ajay Shetty – Helmet](ajayshetty.png) | ![Gayatri Ramaswamy – No Helmet](gayatriramaswamy.png) |
 
-> Make sure the `images/` folder exists in your repo/wiki and contains these two files.
+> These images must be located in the **root** of your repository so the links work correctly.
 
 ---
 
