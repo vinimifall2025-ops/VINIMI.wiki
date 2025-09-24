@@ -1,5 +1,3 @@
-# Dataset Preparation (Real-world)
-
 ## Overview
 The Vinimi project aims to build a Vision-Language Model (VLM)-based system for **construction site safety monitoring**.  
 A reliable dataset is the foundation for this, and our dataset journey happened in **two stages**:
