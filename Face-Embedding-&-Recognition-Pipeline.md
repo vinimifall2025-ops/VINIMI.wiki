@@ -1,5 +1,3 @@
-# Face Embedding & Recognition Pipeline
-
 ## Overview
 The face recognition pipeline connects our dataset of **helmet/no-helmet images** to **real people** through embeddings, metadata, and recognition logic.  
 This ensures our construction site monitoring system isn’t just detecting faces—it can **identify individuals**, link them to their details, and support **safety alerts**.
