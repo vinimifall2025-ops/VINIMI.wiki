@@ -1,5 +1,3 @@
-# Face Recognition in Videos: Pipeline & Majority Voting
-
 ## Overview
 Video analytics is a **key part of our construction site safety monitoring system**.  
 The goal: **identify who is in a video**, using our pre-built gallery of face embeddings from images.
