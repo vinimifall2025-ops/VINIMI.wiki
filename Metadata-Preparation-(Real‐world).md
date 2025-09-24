@@ -1,5 +1,3 @@
-# Metadata Preparation (Real-world)
-
 For the real-world dataset, we followed the **same metadata preparation technique** as in the synthetic dataset.  
 However, since we now have both **images** and **videos**, we created **two separate metadata files**:
 
