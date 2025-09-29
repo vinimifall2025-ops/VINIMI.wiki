@@ -80,4 +80,4 @@ The goal: identify **who is present** and whether they are **wearing a helmet**,
 ![Video Helmet Detection](https://github.com/vinimifall2025-ops/VINIMI/blob/main/images/test_helmet_video_rajinikanth.png)
 
 **Helmet Detection for multiple videos(Video Frame):**  
-![Video Helmet Detection](https://github.com/vinimifall2025-ops/VINIMI/blob/main/images/helmet_on%20and%20off.png)
+![Video Helmet Detection](https://github.com/vinimifall2025-ops/VINIMI/blob/main/images/4_video_object_detection.png)
