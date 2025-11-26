@@ -65,26 +65,9 @@ brew services start mysql
 
 ### Windows: Quick Install
 
-#### Option 1: Using Chocolatey (Recommended)
 
-1. **Install Chocolatey** (open PowerShell as Administrator):
-   ```powershell
-   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-   [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072
-   iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
-   ```
 
-2. **Install dependencies** (PowerShell as Administrator):
-   ```powershell
-   choco install -y git nodejs python mysql-community-server
-   ```
-
-3. **Start MySQL service**:
-   ```powershell
-   net start MySQL80
-   ```
-
-#### Option 2: Manual Installation
+ Manual Installation
 
 1. Download and install from official websites:
    - [Git for Windows](https://git-scm.com/download/win)
