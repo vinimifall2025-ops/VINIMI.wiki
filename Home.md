@@ -59,8 +59,16 @@ VINIMI is an AI-powered workplace safety monitoring system that automates compli
 
 **Frontend**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui
 **Backend**: FastAPI, Python 3.10+, Uvicorn
+## **Technology Stack**
+
+**Frontend**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui
+**Backend**: FastAPI, Python 3.10+, Uvicorn
 **AI/ML**: YOLO v8, DeepFace, Qwen VLM (HuggingFace), OpenCV
 **Database**: MySQL 8.x
 **External**: Twilio (SMS), HuggingFace API (VLM)
 
 ---
+
+## **Deep Dive Documentation**
+
+📖 **[The VINIMI: Purpose and Implementation](./The-VINIMI-:-Purpose-and-Implementation.md)** - Comprehensive guide covering project purpose, technical architecture, core components, feature implementations, database schema, API endpoints, real-world workflows, security, and future roadmap
