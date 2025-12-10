@@ -55,10 +55,7 @@ VINIMI is an AI-powered workplace safety monitoring system that automates compli
 
 ---
 
-## **Technology Stack**
 
-**Frontend**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui
-**Backend**: FastAPI, Python 3.10+, Uvicorn
 ## **Technology Stack**
 
 **Frontend**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui
